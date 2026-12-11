@@ -79,7 +79,7 @@ if __name__ == "__main__":
     llm_filenames = {
         'gpt-5.2-medium': 'data/gpt5.2-medium.xlsx',
         'gpt-oss-20b': 'data/gpt-oss-20b.xlsx',
-        'mistral-3.2-24B': 'data/mistral-small-3.2.xlsx'
+        'mistral-3.2-24B': 'data/mistral-3.2-24B.xlsx'
     }
     human_filename = "data/human.xlsx"
     human_annotations = Comparison().open(filename=human_filename)
